@@ -1,0 +1,1 @@
+Aplikasi Penilaian Karyawan berguna untuk mendata karyawan lalu menilai berdasarkan beberapa kriteria dan parameter kriteria yang titentukan maka akan menampilkan nilai dari parameter tersebut yang nantinya akan mendapatkan nilai normalisasi dan perengkingan.
