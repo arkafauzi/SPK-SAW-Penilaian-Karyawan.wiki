@@ -1,1 +1,1 @@
-Copyright © 2023-2024 [arkfauzi](https://adminlte.io/). All rights reserved.
+Copyright © 2023-2024 [arkfauzi](https://github.com/arkafauzi/). All rights reserved.
